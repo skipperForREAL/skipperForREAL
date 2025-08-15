@@ -10,7 +10,7 @@
 - 💻 Skilled in **Java, Node.js, TypeScript, Python, JavaScript, PostgreSQL, Supabase, and React**.
 - 🔐 Enthusiast in **Ethical Hacking** & **Social Engineering**.
 - 🐍 Strong background in **Python scripting**.
-- 📂 Currently building awesome projects in my [GitHub Repositories](https://github.com/skipperForREAL).
+- 📂 Currently building awesome projects in my [GitHub Repositories](https://github.com/skipperForREAL?tab=repositories).
 
 ---
 
